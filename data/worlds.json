@@ -37,12 +37,12 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 20,
+      "ranking_position": 32,
       "economic_score_raw": 7.442524452860846,
       "market_liquidity_score": 0.861079,
-      "warzone_health_score": 0.6775,
+      "warzone_health_score": 0.6075,
       "final_score": 7.442524,
-      "history_health_score": 0.7,
+      "history_health_score": 0.6,
       "current_operational_score": 0.625,
       "expected_services": 2,
       "rolling_window_entries_target": 7,
@@ -54,6 +54,11 @@
       "market_latest_observation_time": 1794564408.4024777,
       "market_oldest_observation_time": 1794564405.2756753,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "inconclusive",
+          "mark_value": 0.5
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -71,11 +76,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -171,15 +171,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2017-09-12",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 2,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -194,28 +194,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 43,
       "economic_score_raw": 6.992955206923843,
       "market_liquidity_score": 0.844043,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.58,
       "final_score": 6.992955,
-      "history_health_score": 0.6,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.4,
+      "current_operational_score": 1.0,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 70227.92857142858,
       "wz2_expected_value": 86339.42857142858,
       "wz3_expected_value": 156469.2857142857,
       "service_expected_value": 313036.64285714284,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788493553.4673123,
       "market_oldest_observation_time": 1788493553.04487,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -233,11 +236,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -364,9 +362,9 @@
       "ranking_position": null,
       "economic_score_raw": 8.436369137479474,
       "market_liquidity_score": 0.864792,
-      "warzone_health_score": 0.56,
+      "warzone_health_score": 0.42,
       "final_score": 8.436369,
-      "history_health_score": 0.8,
+      "history_health_score": 0.6,
       "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -378,6 +376,11 @@
       "market_latest_observation_time": 1788417929.8007355,
       "market_oldest_observation_time": 1788417929.3615372,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -395,11 +398,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -516,7 +514,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 16,
+      "ranking_position": 25,
       "economic_score_raw": 7.651624542972555,
       "market_liquidity_score": 0.793803,
       "warzone_health_score": 1.0,
@@ -534,6 +532,11 @@
       "market_oldest_observation_time": 1789477120.8949907,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -550,11 +553,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -676,7 +674,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 31,
+      "ranking_position": 47,
       "economic_score_raw": 6.577297916160716,
       "market_liquidity_score": 0.843577,
       "warzone_health_score": 0.58,
@@ -694,6 +692,11 @@
       "market_oldest_observation_time": 1788529545.4927304,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -710,11 +713,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -813,11 +811,11 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 1,
+    "last_detected_services": 2,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -836,14 +834,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 23,
+      "ranking_position": 38,
       "economic_score_raw": 7.169964640070845,
       "market_liquidity_score": 0.9024,
       "warzone_health_score": 1.0,
       "final_score": 7.169965,
       "history_health_score": 1.0,
       "current_operational_score": 1.0,
-      "expected_services": 1,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 69200.14285714286,
       "wz2_expected_value": 89861.78571428571,
@@ -853,6 +851,11 @@
       "market_latest_observation_time": 1788608768.9235413,
       "market_oldest_observation_time": 1788608768.5071695,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -870,11 +873,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -973,11 +971,11 @@
     "tracks_warzone_service": true,
     "timezone": "Europe/Berlin",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 1,
+    "last_detected_services": 2,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -991,14 +989,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 19,
+      "ranking_position": 31,
       "economic_score_raw": 7.486155455423239,
       "market_liquidity_score": 0.793679,
       "warzone_health_score": 1.0,
       "final_score": 7.486155,
       "history_health_score": 1.0,
       "current_operational_score": 1.0,
-      "expected_services": 1,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 59885.857142857145,
       "wz2_expected_value": 107568.14285714286,
@@ -1008,6 +1006,11 @@
       "market_latest_observation_time": 1789379247.9804816,
       "market_oldest_observation_time": 1789379243.548747,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -1025,11 +1028,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -1146,7 +1144,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 13,
+      "ranking_position": 19,
       "economic_score_raw": 8.110917724192705,
       "market_liquidity_score": 0.814223,
       "warzone_health_score": 1.0,
@@ -1164,6 +1162,11 @@
       "market_oldest_observation_time": 1788525942.809528,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -1180,11 +1183,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -1283,11 +1281,11 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 1,
+    "last_detected_services": 2,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -1306,14 +1304,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 26,
+      "ranking_position": 41,
       "economic_score_raw": 7.109719184759697,
       "market_liquidity_score": 0.89749,
       "warzone_health_score": 1.0,
       "final_score": 7.109719,
       "history_health_score": 1.0,
       "current_operational_score": 1.0,
-      "expected_services": 1,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 63262.42857142857,
       "wz2_expected_value": 80148.21428571429,
@@ -1323,6 +1321,11 @@
       "market_latest_observation_time": 1789472817.849459,
       "market_oldest_observation_time": 1789472813.2510185,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -1340,11 +1343,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -1492,6 +1490,11 @@
       "market_oldest_observation_time": null,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -1508,11 +1511,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -1608,15 +1606,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "Europe/Berlin",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -1626,28 +1624,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 7,
       "economic_score_raw": 9.197366942773392,
       "market_liquidity_score": 0.485219,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": 9.197367,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 92350.35714285714,
       "wz2_expected_value": 87011.85714285714,
       "wz3_expected_value": 206568.5,
       "service_expected_value": 385930.7142857143,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788616104.6443017,
       "market_oldest_observation_time": 1788616104.053309,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -1665,11 +1666,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -1806,6 +1802,11 @@
       "market_oldest_observation_time": 1788190435.8985684,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -1822,11 +1823,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -1957,6 +1953,11 @@
       "market_oldest_observation_time": 1788289421.01278,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -1973,11 +1974,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -2108,6 +2104,11 @@
       "market_oldest_observation_time": 1788285808.9204826,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -2124,11 +2125,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -2260,6 +2256,11 @@
       "market_oldest_observation_time": 1787947823.7787766,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -2276,11 +2277,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -2417,6 +2413,11 @@
       "market_oldest_observation_time": null,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -2433,11 +2434,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -2560,9 +2556,9 @@
       "ranking_position": null,
       "economic_score_raw": null,
       "market_liquidity_score": null,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.28,
       "final_score": null,
-      "history_health_score": 0.6,
+      "history_health_score": 0.4,
       "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -2574,6 +2570,11 @@
       "market_latest_observation_time": null,
       "market_oldest_observation_time": null,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -2591,11 +2592,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -2691,15 +2687,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2017-07-04",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 2,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -2714,28 +2710,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 20,
       "economic_score_raw": 8.090460126428399,
       "market_liquidity_score": 0.788627,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.58,
       "final_score": 8.09046,
-      "history_health_score": 0.6,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.4,
+      "current_operational_score": 1.0,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 75314.85714285714,
       "wz2_expected_value": 89637.5,
       "wz3_expected_value": 177315.7142857143,
       "service_expected_value": 342268.0714285715,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789368382.838169,
       "market_oldest_observation_time": 1789368378.4105697,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -2753,11 +2752,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -2888,6 +2882,11 @@
       "market_oldest_observation_time": 1788373572.0785995,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -2904,11 +2903,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -3028,9 +3022,9 @@
       "ranking_position": 1,
       "economic_score_raw": 24.977674760099713,
       "market_liquidity_score": 0.785797,
-      "warzone_health_score": 0.58,
+      "warzone_health_score": 0.72,
       "final_score": 24.977675,
-      "history_health_score": 0.4,
+      "history_health_score": 0.6,
       "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -3042,6 +3036,11 @@
       "market_latest_observation_time": 1788486436.6376987,
       "market_oldest_observation_time": 1788486436.4149208,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -3061,11 +3060,6 @@
           "date": "2026-12-04",
           "mark": "healthy",
           "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "trolls",
-          "mark_value": 0.0
         }
       ],
       "market": {
@@ -3162,11 +3156,11 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 3,
+      "Gnomevil": 3,
+      "Abyssador": 3
     },
-    "last_detected_services": 1,
+    "last_detected_services": 3,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -3195,14 +3189,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 30,
+      "ranking_position": 46,
       "economic_score_raw": 6.808614926768857,
       "market_liquidity_score": 0.832369,
       "warzone_health_score": 1.0,
       "final_score": 6.808615,
       "history_health_score": 1.0,
       "current_operational_score": 1.0,
-      "expected_services": 1,
+      "expected_services": 3,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 67447.0,
       "wz2_expected_value": 85067.64285714286,
@@ -3212,6 +3206,11 @@
       "market_latest_observation_time": 1789281983.5068133,
       "market_oldest_observation_time": 1789281979.144387,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -3229,11 +3228,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -3344,7 +3338,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 29,
+      "ranking_position": 45,
       "economic_score_raw": 6.8917575618771325,
       "market_liquidity_score": 0.493803,
       "warzone_health_score": 0.58,
@@ -3361,6 +3355,11 @@
       "market_latest_observation_time": 1788536739.011745,
       "market_oldest_observation_time": 1788536738.5884683,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -3380,11 +3379,6 @@
           "date": "2026-12-04",
           "mark": "na",
           "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "healthy",
-          "mark_value": 1.0
         }
       ],
       "market": {
@@ -3499,7 +3493,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 17,
+      "ranking_position": 28,
       "economic_score_raw": 7.597176531658869,
       "market_liquidity_score": 0.834735,
       "warzone_health_score": 0.72,
@@ -3517,6 +3511,11 @@
       "market_oldest_observation_time": 1788356688.4134493,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -3533,11 +3532,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -3654,7 +3648,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 21,
+      "ranking_position": 35,
       "economic_score_raw": 7.3466069475020594,
       "market_liquidity_score": 0.861284,
       "warzone_health_score": 0.58,
@@ -3671,6 +3665,11 @@
       "market_latest_observation_time": 1788421551.7233512,
       "market_oldest_observation_time": 1788421551.3346815,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -3690,11 +3689,6 @@
           "date": "2026-12-04",
           "mark": "trolls",
           "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "healthy",
-          "mark_value": 1.0
         }
       ],
       "market": {
@@ -3819,7 +3813,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 8,
+      "ranking_position": 14,
       "economic_score_raw": 8.471995588391623,
       "market_liquidity_score": 0.498515,
       "warzone_health_score": 0.58,
@@ -3837,6 +3831,11 @@
       "market_oldest_observation_time": 1789447573.3066726,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -3853,11 +3852,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -3988,6 +3982,11 @@
       "market_oldest_observation_time": 1788540368.9568775,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -4004,11 +4003,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -4139,6 +4133,11 @@
       "market_oldest_observation_time": 1788632786.1908982,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -4155,11 +4154,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -4290,6 +4284,11 @@
       "market_oldest_observation_time": 1788108614.1107018,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -4306,11 +4305,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -4409,11 +4403,11 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 3,
+      "Gnomevil": 3,
+      "Abyssador": 3
     },
-    "last_detected_services": 1,
+    "last_detected_services": 3,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -4442,14 +4436,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 9,
+      "ranking_position": 15,
       "economic_score_raw": 8.314046131410297,
       "market_liquidity_score": 0.877799,
       "warzone_health_score": 0.65,
       "final_score": 8.314046,
       "history_health_score": 0.5,
       "current_operational_score": 1.0,
-      "expected_services": 1,
+      "expected_services": 3,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 82687.92857142858,
       "wz2_expected_value": 99976.14285714286,
@@ -4459,6 +4453,11 @@
       "market_latest_observation_time": 1788574785.9893425,
       "market_oldest_observation_time": 1788574785.5540233,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -4478,11 +4477,6 @@
           "date": "2026-12-04",
           "mark": "inconclusive",
           "mark_value": 0.5
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "healthy",
-          "mark_value": 1.0
         }
       ],
       "market": {
@@ -4576,15 +4570,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -4594,28 +4588,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 22,
       "economic_score_raw": 7.95526830385748,
       "market_liquidity_score": 0.774843,
-      "warzone_health_score": 0.14,
+      "warzone_health_score": 0.44,
       "final_score": 7.955268,
       "history_health_score": 0.2,
-      "current_operational_score": 0.0,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 69091.21428571429,
       "wz2_expected_value": 93974.78571428571,
       "wz3_expected_value": 179245.7857142857,
       "service_expected_value": 342311.7857142857,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788623149.0342581,
       "market_oldest_observation_time": 1788623148.6521378,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -4635,11 +4632,6 @@
           "date": "2026-12-04",
           "mark": "healthy",
           "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "trolls",
-          "mark_value": 0.0
         }
       ],
       "market": {
@@ -4759,7 +4751,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 3,
+      "ranking_position": 5,
       "economic_score_raw": 9.468144731336636,
       "market_liquidity_score": 0.837244,
       "warzone_health_score": 0.72,
@@ -4777,6 +4769,11 @@
       "market_oldest_observation_time": 1788335137.5840673,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -4793,11 +4790,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -4893,22 +4885,21 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": null,
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [],
     "warzone_economic_ranking": {
       "is_ranked": false,
       "insufficient_data": true,
       "insufficient_data_reasons": [
-        "excluded_na_world",
         "missing_adjusted_effective_prices",
         "missing_economic_inputs",
         "missing_market_snapshot:gill_necklace",
@@ -4920,20 +4911,25 @@
       "ranking_position": null,
       "economic_score_raw": null,
       "market_liquidity_score": null,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": null,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": null,
       "wz2_expected_value": null,
       "wz3_expected_value": null,
       "service_expected_value": null,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": null,
       "market_oldest_observation_time": null,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -4951,11 +4947,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -5093,6 +5084,11 @@
       "market_oldest_observation_time": null,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -5109,11 +5105,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -5244,6 +5235,11 @@
       "market_oldest_observation_time": 1788104965.9463866,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -5262,11 +5258,6 @@
           "date": "2026-12-04",
           "mark": "healthy",
           "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "na",
-          "mark_value": 0.0
         }
       ],
       "market": {
@@ -5386,9 +5377,9 @@
       "ranking_position": null,
       "economic_score_raw": 10.191774394266014,
       "market_liquidity_score": 0.592371,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.14,
       "final_score": 10.191774,
-      "history_health_score": 0.4,
+      "history_health_score": 0.2,
       "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -5400,6 +5391,11 @@
       "market_latest_observation_time": 1788282603.4395473,
       "market_oldest_observation_time": 1788282603.1250083,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -5417,11 +5413,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -5520,11 +5511,11 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 3,
+      "Gnomevil": 3,
+      "Abyssador": 3
     },
-    "last_detected_services": 1,
+    "last_detected_services": 3,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -5548,14 +5539,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 25,
+      "ranking_position": 40,
       "economic_score_raw": 7.124408081994207,
       "market_liquidity_score": 0.796473,
       "warzone_health_score": 1.0,
       "final_score": 7.124408,
       "history_health_score": 1.0,
       "current_operational_score": 1.0,
-      "expected_services": 1,
+      "expected_services": 3,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 66844.0,
       "wz2_expected_value": 87145.28571428571,
@@ -5565,6 +5556,11 @@
       "market_latest_observation_time": 1788641825.6274288,
       "market_oldest_observation_time": 1788641825.2188456,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -5582,11 +5578,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -5717,6 +5708,11 @@
       "market_oldest_observation_time": 1788519023.5546505,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -5733,11 +5729,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -5854,7 +5845,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 4,
+      "ranking_position": 6,
       "economic_score_raw": 9.263581701361773,
       "market_liquidity_score": 0.710186,
       "warzone_health_score": 0.44,
@@ -5871,6 +5862,11 @@
       "market_latest_observation_time": 1789397179.3842912,
       "market_oldest_observation_time": 1789397175.8853257,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -5890,11 +5886,6 @@
           "date": "2026-12-04",
           "mark": "na",
           "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "healthy",
-          "mark_value": 1.0
         }
       ],
       "market": {
@@ -5988,15 +5979,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2018-04-19",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 3,
+      "Gnomevil": 3,
+      "Abyssador": 3
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 3,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -6016,28 +6007,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 33,
       "economic_score_raw": 7.394717612874232,
       "market_liquidity_score": 0.878921,
-      "warzone_health_score": 0.56,
+      "warzone_health_score": 0.72,
       "final_score": 7.394718,
-      "history_health_score": 0.8,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.6,
+      "current_operational_score": 1.0,
+      "expected_services": 3,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 72117.5,
       "wz2_expected_value": 77369.21428571429,
       "wz3_expected_value": 158447.2857142857,
       "service_expected_value": 307934.0,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788586836.3382168,
       "market_oldest_observation_time": 1788586835.9165885,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -6055,11 +6049,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -6155,15 +6144,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2017-09-05",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 2,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "inconclusive",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -6183,28 +6172,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 36,
       "economic_score_raw": 7.301701994033599,
       "market_liquidity_score": 0.748316,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.4675,
       "final_score": 7.301702,
-      "history_health_score": 0.6,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.4,
+      "current_operational_score": 0.625,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 68522.64285714286,
       "wz2_expected_value": 85709.92857142858,
       "wz3_expected_value": 177942.7142857143,
       "service_expected_value": 332175.2857142857,
-      "current_mark_value": 0.0,
+      "current_mark_value": 0.5,
       "market_latest_observation_time": 1788439476.6562767,
       "market_oldest_observation_time": 1788439476.2433016,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -6222,11 +6214,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -6357,6 +6344,11 @@
       "market_oldest_observation_time": 1788029127.3077369,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -6373,11 +6365,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -6508,6 +6495,11 @@
       "market_oldest_observation_time": 1788504415.7769976,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -6524,11 +6516,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -6645,12 +6632,12 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 27,
+      "ranking_position": 42,
       "economic_score_raw": 7.003499687384774,
       "market_liquidity_score": 0.869474,
-      "warzone_health_score": 0.51,
+      "warzone_health_score": 0.58,
       "final_score": 7.0035,
-      "history_health_score": 0.3,
+      "history_health_score": 0.4,
       "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -6662,6 +6649,11 @@
       "market_latest_observation_time": 1788360342.8744707,
       "market_oldest_observation_time": 1788360342.4453368,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -6681,11 +6673,6 @@
           "date": "2026-12-04",
           "mark": "healthy",
           "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "inconclusive",
-          "mark_value": 0.5
         }
       ],
       "market": {
@@ -6814,6 +6801,11 @@
       "market_oldest_observation_time": 1788200549.8380404,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -6830,11 +6822,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -6951,7 +6938,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 33,
+      "ranking_position": 49,
       "economic_score_raw": 6.002734064271371,
       "market_liquidity_score": 0.814782,
       "warzone_health_score": 1.0,
@@ -6969,6 +6956,11 @@
       "market_oldest_observation_time": 1794646229.973539,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -6985,11 +6977,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -7127,6 +7114,11 @@
       "market_oldest_observation_time": null,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -7143,11 +7135,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -7279,6 +7266,11 @@
       "market_oldest_observation_time": 1788119125.2067134,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -7295,11 +7287,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -7421,9 +7408,9 @@
       "ranking_position": null,
       "economic_score_raw": null,
       "market_liquidity_score": null,
-      "warzone_health_score": 0.51,
+      "warzone_health_score": 0.58,
       "final_score": null,
-      "history_health_score": 0.3,
+      "history_health_score": 0.4,
       "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -7435,6 +7422,11 @@
       "market_latest_observation_time": null,
       "market_oldest_observation_time": null,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -7452,11 +7444,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "inconclusive",
-          "mark_value": 0.5
-        },
-        {
-          "date": "2026-12-03",
           "mark": "inconclusive",
           "mark_value": 0.5
         }
@@ -7578,7 +7565,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 28,
+      "ranking_position": 44,
       "economic_score_raw": 6.902413439545706,
       "market_liquidity_score": 0.847791,
       "warzone_health_score": 1.0,
@@ -7596,6 +7583,11 @@
       "market_oldest_observation_time": 1788497760.1395035,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -7612,11 +7604,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -7712,15 +7699,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "Europe/Berlin",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -7730,28 +7717,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 10,
       "economic_score_raw": 8.74613067734538,
       "market_liquidity_score": 0.859322,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.58,
       "final_score": 8.746131,
-      "history_health_score": 0.6,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.4,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 80085.85714285714,
       "wz2_expected_value": 90330.78571428571,
       "wz3_expected_value": 194634.35714285716,
       "service_expected_value": 365051.0,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789422467.0058992,
       "market_oldest_observation_time": 1789422463.1005147,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -7769,11 +7759,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -7896,9 +7881,9 @@
       "ranking_position": null,
       "economic_score_raw": null,
       "market_liquidity_score": null,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.14,
       "final_score": null,
-      "history_health_score": 0.4,
+      "history_health_score": 0.2,
       "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -7910,6 +7895,11 @@
       "market_latest_observation_time": null,
       "market_oldest_observation_time": null,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -7927,11 +7917,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -8062,6 +8047,11 @@
       "market_oldest_observation_time": 1788638847.6779315,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -8078,11 +8068,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -8204,7 +8189,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 6,
+      "ranking_position": 9,
       "economic_score_raw": 8.86771921520523,
       "market_liquidity_score": 0.707459,
       "warzone_health_score": 0.58,
@@ -8222,6 +8207,11 @@
       "market_oldest_observation_time": 1788248838.6503024,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -8238,11 +8228,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -8373,6 +8358,11 @@
       "market_oldest_observation_time": 1788515227.098776,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -8389,11 +8379,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -8492,11 +8477,11 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 1,
+    "last_detected_services": 2,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -8520,14 +8505,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 5,
+      "ranking_position": 8,
       "economic_score_raw": 9.182197665621961,
       "market_liquidity_score": 0.818891,
       "warzone_health_score": 0.86,
       "final_score": 9.182198,
       "history_health_score": 0.8,
       "current_operational_score": 1.0,
-      "expected_services": 1,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 77203.71428571429,
       "wz2_expected_value": 128858.07142857143,
@@ -8537,6 +8522,11 @@
       "market_latest_observation_time": 1789444017.17649,
       "market_oldest_observation_time": 1789444013.7601352,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -8554,11 +8544,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -8657,12 +8642,12 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
+      "Deathstrike": 1,
       "Gnomevil": 1,
       "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "trolls",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -8680,23 +8665,28 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 32,
+      "ranking_position": 48,
       "economic_score_raw": 6.562699251068998,
       "market_liquidity_score": 0.832261,
-      "warzone_health_score": 0.71,
+      "warzone_health_score": 0.72,
       "final_score": 6.562699,
-      "history_health_score": 0.8,
-      "current_operational_score": 0.5,
+      "history_health_score": 0.6,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 59699.0,
       "wz2_expected_value": 82308.28571428571,
       "wz3_expected_value": 154424.2142857143,
       "service_expected_value": 296431.5,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789382734.0336075,
       "market_oldest_observation_time": 1789382729.7586844,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "trolls",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "trolls",
@@ -8714,11 +8704,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -8835,7 +8820,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 10,
+      "ranking_position": 16,
       "economic_score_raw": 8.193833338875402,
       "market_liquidity_score": 0.858102,
       "warzone_health_score": 1.0,
@@ -8853,6 +8838,11 @@
       "market_oldest_observation_time": 1788342373.1649413,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -8869,11 +8859,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -9004,6 +8989,11 @@
       "market_oldest_observation_time": 1788635796.7934241,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -9020,11 +9010,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -9146,9 +9131,9 @@
       "ranking_position": null,
       "economic_score_raw": 11.286931427288593,
       "market_liquidity_score": 0.640502,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.14,
       "final_score": 11.286931,
-      "history_health_score": 0.4,
+      "history_health_score": 0.2,
       "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -9160,6 +9145,11 @@
       "market_latest_observation_time": 1785709111.1183069,
       "market_oldest_observation_time": 1785709110.717451,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -9177,11 +9167,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -9277,15 +9262,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2017-12-12",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 3,
+      "Gnomevil": 3,
+      "Abyssador": 3
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 3,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -9305,28 +9290,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 26,
       "economic_score_raw": 7.6500003364443225,
       "market_liquidity_score": 0.835871,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": 7.65,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
+      "expected_services": 3,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 68956.92857142858,
       "wz2_expected_value": 85790.71428571429,
       "wz3_expected_value": 170077.92857142858,
       "service_expected_value": 324825.5714285715,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788648371.2558234,
       "market_oldest_observation_time": 1788648370.8289795,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -9346,11 +9334,6 @@
           "date": "2026-12-04",
           "mark": "trolls",
           "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "healthy",
-          "mark_value": 1.0
         }
       ],
       "market": {
@@ -9470,7 +9453,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 11,
+      "ranking_position": 17,
       "economic_score_raw": 8.191306940017142,
       "market_liquidity_score": 0.542478,
       "warzone_health_score": 0.72,
@@ -9488,6 +9471,11 @@
       "market_oldest_observation_time": 1789451196.1094067,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -9504,11 +9492,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -9650,6 +9633,11 @@
       "market_oldest_observation_time": 1788507964.375769,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -9666,11 +9654,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -9766,22 +9749,21 @@
     "transfer_type": "blocked",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": null,
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [],
     "warzone_economic_ranking": {
       "is_ranked": false,
       "insufficient_data": true,
       "insufficient_data_reasons": [
-        "excluded_na_world",
         "missing_adjusted_effective_prices",
         "missing_economic_inputs",
         "missing_market_snapshot:gill_necklace",
@@ -9793,20 +9775,25 @@
       "ranking_position": null,
       "economic_score_raw": null,
       "market_liquidity_score": null,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": null,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": null,
       "wz2_expected_value": null,
       "wz3_expected_value": null,
       "service_expected_value": null,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": null,
       "market_oldest_observation_time": null,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -9824,11 +9811,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -9924,15 +9906,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 2,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -9947,28 +9929,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 12,
       "economic_score_raw": 8.499357968565604,
       "market_liquidity_score": 0.826724,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": 8.499358,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 84241.64285714286,
       "wz2_expected_value": 98122.85714285714,
       "wz3_expected_value": 179795.57142857142,
       "service_expected_value": 362160.0714285714,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789440398.3438737,
       "market_oldest_observation_time": 1789440394.8573163,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -9986,11 +9971,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -10107,7 +10087,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 15,
+      "ranking_position": 23,
       "economic_score_raw": 7.800391801314639,
       "market_liquidity_score": 0.74577,
       "warzone_health_score": 1.0,
@@ -10125,6 +10105,11 @@
       "market_oldest_observation_time": 1789386433.0907989,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -10141,11 +10126,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -10276,6 +10256,11 @@
       "market_oldest_observation_time": 1788223973.2379875,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -10292,11 +10277,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -10423,7 +10403,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 22,
+      "ranking_position": 37,
       "economic_score_raw": 7.290385713249372,
       "market_liquidity_score": 0.904129,
       "warzone_health_score": 1.0,
@@ -10441,6 +10421,11 @@
       "market_oldest_observation_time": 1788479310.0483406,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -10457,11 +10442,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -10557,15 +10537,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2017-05-17",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 3,
+      "Gnomevil": 3,
+      "Abyssador": 3
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 3,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -10585,28 +10565,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 24,
       "economic_score_raw": 7.756669663025704,
       "market_liquidity_score": 0.8744,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.58,
       "final_score": 7.75667,
-      "history_health_score": 0.6,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.4,
+      "current_operational_score": 1.0,
+      "expected_services": 3,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 67736.78571428571,
       "wz2_expected_value": 86745.28571428571,
       "wz3_expected_value": 179583.2857142857,
       "service_expected_value": 334065.35714285716,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789278377.4569817,
       "market_oldest_observation_time": 1789278372.97843,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -10624,11 +10607,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -10766,6 +10744,11 @@
       "market_oldest_observation_time": null,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -10782,11 +10765,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -10903,7 +10881,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 14,
+      "ranking_position": 21,
       "economic_score_raw": 7.996612996387424,
       "market_liquidity_score": 0.82978,
       "warzone_health_score": 1.0,
@@ -10921,6 +10899,11 @@
       "market_oldest_observation_time": 1789354016.5083168,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -10937,11 +10920,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -11072,6 +11050,11 @@
       "market_oldest_observation_time": 1788032722.140047,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -11088,11 +11071,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -11219,12 +11197,12 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 24,
+      "ranking_position": 39,
       "economic_score_raw": 7.125330194982063,
       "market_liquidity_score": 0.458565,
-      "warzone_health_score": 0.4675,
+      "warzone_health_score": 0.3975,
       "final_score": 7.12533,
-      "history_health_score": 0.4,
+      "history_health_score": 0.3,
       "current_operational_score": 0.625,
       "expected_services": 2,
       "rolling_window_entries_target": 7,
@@ -11236,6 +11214,11 @@
       "market_latest_observation_time": 1789436905.6440258,
       "market_oldest_observation_time": 1789436901.2683954,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "inconclusive",
+          "mark_value": 0.5
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -11253,11 +11236,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -11388,6 +11366,11 @@
       "market_oldest_observation_time": 1788464948.5536053,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -11404,11 +11387,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -11539,6 +11517,11 @@
       "market_oldest_observation_time": 1788274582.8669012,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -11555,11 +11538,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -11676,7 +11654,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 18,
+      "ranking_position": 29,
       "economic_score_raw": 7.592893643068992,
       "market_liquidity_score": 0.839146,
       "warzone_health_score": 1.0,
@@ -11694,6 +11672,11 @@
       "market_oldest_observation_time": 1789296376.6798818,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -11710,11 +11693,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -11849,6 +11827,11 @@
       "market_oldest_observation_time": 1788353133.6888554,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -11865,11 +11848,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -12007,6 +11985,11 @@
       "market_oldest_observation_time": null,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -12023,11 +12006,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -12123,15 +12101,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -12141,28 +12119,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 3,
       "economic_score_raw": 10.867819614130866,
       "market_liquidity_score": 0.70554,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.58,
       "final_score": 10.86782,
-      "history_health_score": 0.6,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.4,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 108956.92857142857,
       "wz2_expected_value": 150158.57142857142,
       "wz3_expected_value": 209542.14285714287,
       "service_expected_value": 468657.64285714284,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788533147.751734,
       "market_oldest_observation_time": 1788533147.3930633,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -12180,11 +12161,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -12284,11 +12260,11 @@
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
       "Deathstrike": 3,
-      "Gnomevil": 3,
+      "Gnomevil": 4,
       "Abyssador": 3
     },
     "last_detected_services": 3,
-    "mark": "healthy",
+    "mark": "inconclusive",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -12316,23 +12292,28 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 12,
+      "ranking_position": 18,
       "economic_score_raw": 8.116099695716093,
       "market_liquidity_score": 0.840956,
-      "warzone_health_score": 1.0,
+      "warzone_health_score": 0.94375,
       "final_score": 8.1161,
       "history_health_score": 1.0,
-      "current_operational_score": 1.0,
-      "expected_services": 3,
+      "current_operational_score": 0.8125,
+      "expected_services": 4,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 85280.64285714286,
       "wz2_expected_value": 82735.35714285714,
       "wz3_expected_value": 171109.42857142858,
       "service_expected_value": 339125.4285714286,
-      "current_mark_value": 1.0,
+      "current_mark_value": 0.5,
       "market_latest_observation_time": 1788902103.0696998,
       "market_oldest_observation_time": 1788773916.527613,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
         {
           "date": "2026-12-07",
           "mark": "healthy",
@@ -12350,11 +12331,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -12450,15 +12426,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -12468,28 +12444,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 30,
       "economic_score_raw": 7.573515371072588,
       "market_liquidity_score": 0.819993,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": 7.573515,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 64162.42857142857,
       "wz2_expected_value": 85644.35714285714,
       "wz3_expected_value": 169752.2857142857,
       "service_expected_value": 319559.0714285714,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788612393.3303924,
       "market_oldest_observation_time": 1788612392.9173515,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -12507,11 +12486,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -12642,6 +12616,11 @@
       "market_oldest_observation_time": 1788115519.8926945,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -12658,11 +12637,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -12758,15 +12732,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2017-10-19",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "Europe/Berlin",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -12776,28 +12750,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 11,
       "economic_score_raw": 8.675691821017512,
       "market_liquidity_score": 0.834243,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.58,
       "final_score": 8.675692,
-      "history_health_score": 0.6,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.4,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 89198.0,
       "wz2_expected_value": 92532.5,
       "wz3_expected_value": 183418.2142857143,
       "service_expected_value": 365148.7142857143,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788601550.5735838,
       "market_oldest_observation_time": 1788601550.1452491,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -12815,11 +12792,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -12942,9 +12914,9 @@
       "ranking_position": null,
       "economic_score_raw": null,
       "market_liquidity_score": null,
-      "warzone_health_score": 0.07,
+      "warzone_health_score": 0.0,
       "final_score": null,
-      "history_health_score": 0.1,
+      "history_health_score": 0.0,
       "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
@@ -12956,6 +12928,11 @@
       "market_latest_observation_time": null,
       "market_oldest_observation_time": null,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -12975,11 +12952,6 @@
           "date": "2026-12-04",
           "mark": "na",
           "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
-          "mark": "inconclusive",
-          "mark_value": 0.5
         }
       ],
       "market": {
@@ -13115,6 +13087,11 @@
       "market_oldest_observation_time": null,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -13131,11 +13108,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -13231,15 +13203,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2018-04-19",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 2,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -13254,28 +13226,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 34,
       "economic_score_raw": 7.391917915798818,
       "market_liquidity_score": 0.86514,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": 7.391918,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 61574.07142857143,
       "wz2_expected_value": 91353.21428571429,
       "wz3_expected_value": 156340.0,
       "service_expected_value": 309267.2857142857,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789364801.1382413,
       "market_oldest_observation_time": 1789364796.813203,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -13293,11 +13268,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -13393,15 +13363,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "Europe/Berlin",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -13411,28 +13381,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 4,
       "economic_score_raw": 9.563978684033206,
       "market_liquidity_score": 0.578225,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": 9.563979,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 80201.57142857142,
       "wz2_expected_value": 118868.57142857142,
       "wz3_expected_value": 200380.35714285713,
       "service_expected_value": 399450.5,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789483591.757523,
       "market_oldest_observation_time": 1789483588.315338,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -13450,11 +13423,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -13571,7 +13539,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 7,
+      "ranking_position": 13,
       "economic_score_raw": 8.473523813732392,
       "market_liquidity_score": 0.808061,
       "warzone_health_score": 1.0,
@@ -13589,6 +13557,11 @@
       "market_oldest_observation_time": 1788086730.0214844,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "healthy",
+          "mark_value": 1.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "healthy",
           "mark_value": 1.0
@@ -13605,11 +13578,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -13705,15 +13673,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 1,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -13723,28 +13691,31 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 27,
       "economic_score_raw": 7.612732312818341,
       "market_liquidity_score": 0.832751,
-      "warzone_health_score": 0.28,
+      "warzone_health_score": 0.44,
       "final_score": 7.612732,
-      "history_health_score": 0.4,
-      "current_operational_score": 0.0,
+      "history_health_score": 0.2,
+      "current_operational_score": 1.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 59416.357142857145,
       "wz2_expected_value": 83399.57142857142,
       "wz3_expected_value": 175748.64285714284,
       "service_expected_value": 318564.5714285714,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1788349533.4590003,
       "market_oldest_observation_time": 1788349533.070843,
       "history_last_five_days": [
+        {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
         {
           "date": "2026-12-07",
           "mark": "na",
@@ -13762,11 +13733,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "healthy",
-          "mark_value": 1.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "healthy",
           "mark_value": 1.0
         }
@@ -13897,6 +13863,11 @@
       "market_oldest_observation_time": 1788457649.9245088,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -13913,11 +13884,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
@@ -14048,6 +14014,11 @@
       "market_oldest_observation_time": 1788461152.6678412,
       "history_last_five_days": [
         {
+          "date": "2026-12-08",
+          "mark": "na",
+          "mark_value": 0.0
+        },
+        {
           "date": "2026-12-07",
           "mark": "na",
           "mark_value": 0.0
@@ -14064,11 +14035,6 @@
         },
         {
           "date": "2026-12-04",
-          "mark": "na",
-          "mark_value": 0.0
-        },
-        {
-          "date": "2026-12-03",
           "mark": "na",
           "mark_value": 0.0
         }
