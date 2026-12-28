@@ -842,7 +842,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 8,
+      "ranking_position": 5,
       "economic_score_raw": 7.169964640070845,
       "market_liquidity_score": 0.9024,
       "warzone_health_score": 1.0,
@@ -997,7 +997,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 4,
+      "ranking_position": 3,
       "economic_score_raw": 7.486155455423239,
       "market_liquidity_score": 0.793679,
       "warzone_health_score": 0.79,
@@ -1288,15 +1288,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
-      "Gnomevil": 0,
-      "Abyssador": 0
+      "Deathstrike": 2,
+      "Gnomevil": 2,
+      "Abyssador": 2
     },
-    "last_detected_services": 0,
-    "mark": "na",
+    "last_detected_services": 2,
+    "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -1311,25 +1311,23 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 6,
       "economic_score_raw": 7.109719184759697,
       "market_liquidity_score": 0.89749,
-      "warzone_health_score": 0.42,
+      "warzone_health_score": 0.72,
       "final_score": 7.109719,
       "history_health_score": 0.6,
-      "current_operational_score": 0.0,
-      "expected_services": 1,
+      "current_operational_score": 1.0,
+      "expected_services": 2,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 63262.42857142857,
       "wz2_expected_value": 80148.21428571429,
       "wz3_expected_value": 164964.2857142857,
       "service_expected_value": 308374.9285714286,
-      "current_mark_value": 0.0,
+      "current_mark_value": 1.0,
       "market_latest_observation_time": 1789472817.849459,
       "market_oldest_observation_time": 1789472813.2510185,
       "history_last_five_days": [
@@ -6019,15 +6017,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2018-04-19",
-    "tracks_warzone_service": true,
+    "tracks_warzone_service": false,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 1,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Deathstrike": 0,
+      "Gnomevil": 0,
+      "Abyssador": 0
     },
-    "last_detected_services": 1,
-    "mark": "healthy",
+    "last_detected_services": 0,
+    "mark": "na",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -6047,23 +6045,25 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": true,
-      "insufficient_data": false,
-      "insufficient_data_reasons": [],
-      "ranking_position": 5,
+      "is_ranked": false,
+      "insufficient_data": true,
+      "insufficient_data_reasons": [
+        "excluded_na_world"
+      ],
+      "ranking_position": null,
       "economic_score_raw": 7.394717612874232,
       "market_liquidity_score": 0.878921,
-      "warzone_health_score": 0.86,
+      "warzone_health_score": 0.56,
       "final_score": 7.394718,
       "history_health_score": 0.8,
-      "current_operational_score": 1.0,
+      "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 72117.5,
       "wz2_expected_value": 77369.21428571429,
       "wz3_expected_value": 158447.2857142857,
       "service_expected_value": 307934.0,
-      "current_mark_value": 1.0,
+      "current_mark_value": 0.0,
       "market_latest_observation_time": 1788586836.3382168,
       "market_oldest_observation_time": 1788586835.9165885,
       "history_last_five_days": [
@@ -7612,7 +7612,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 9,
+      "ranking_position": 7,
       "economic_score_raw": 6.902413439545706,
       "market_liquidity_score": 0.847791,
       "warzone_health_score": 1.0,
@@ -8692,15 +8692,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2017-09-12",
-    "tracks_warzone_service": false,
+    "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 0,
+      "Deathstrike": 1,
       "Gnomevil": 0,
       "Abyssador": 0
     },
     "last_detected_services": 0,
-    "mark": "na",
+    "mark": "inconclusive",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -8715,25 +8715,23 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": false,
-      "insufficient_data": true,
-      "insufficient_data_reasons": [
-        "excluded_na_world"
-      ],
-      "ranking_position": null,
+      "is_ranked": true,
+      "insufficient_data": false,
+      "insufficient_data_reasons": [],
+      "ranking_position": 8,
       "economic_score_raw": 6.562699251068998,
       "market_liquidity_score": 0.832261,
-      "warzone_health_score": 0.35,
+      "warzone_health_score": 0.425,
       "final_score": 6.562699,
       "history_health_score": 0.5,
-      "current_operational_score": 0.0,
+      "current_operational_score": 0.25,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 59699.0,
       "wz2_expected_value": 82308.28571428571,
       "wz3_expected_value": 154424.2142857143,
       "service_expected_value": 296431.5,
-      "current_mark_value": 0.0,
+      "current_mark_value": 0.5,
       "market_latest_observation_time": 1789382734.0336075,
       "market_oldest_observation_time": 1789382729.7586844,
       "history_last_five_days": [
@@ -10469,7 +10467,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 7,
+      "ranking_position": 4,
       "economic_score_raw": 7.290385713249372,
       "market_liquidity_score": 0.904129,
       "warzone_health_score": 0.93,
@@ -11726,7 +11724,7 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 3,
+      "ranking_position": 2,
       "economic_score_raw": 7.592893643068992,
       "market_liquidity_score": 0.839146,
       "warzone_health_score": 0.86,
@@ -11860,15 +11858,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "release",
-    "tracks_warzone_service": true,
+    "tracks_warzone_service": false,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
       "Deathstrike": 0,
-      "Gnomevil": 1,
-      "Abyssador": 1
+      "Gnomevil": 0,
+      "Abyssador": 0
     },
     "last_detected_services": 0,
-    "mark": "trolls",
+    "mark": "na",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -11878,16 +11876,18 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": true,
-      "insufficient_data": false,
-      "insufficient_data_reasons": [],
-      "ranking_position": 1,
+      "is_ranked": false,
+      "insufficient_data": true,
+      "insufficient_data_reasons": [
+        "excluded_na_world"
+      ],
+      "ranking_position": null,
       "economic_score_raw": 11.985128741789598,
       "market_liquidity_score": 0.699987,
-      "warzone_health_score": 0.36,
+      "warzone_health_score": 0.21,
       "final_score": 11.985129,
       "history_health_score": 0.3,
-      "current_operational_score": 0.5,
+      "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 129108.0,
@@ -12333,11 +12333,11 @@
     "tracks_warzone_service": true,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
-      "Deathstrike": 2,
-      "Gnomevil": 2,
-      "Abyssador": 2
+      "Deathstrike": 1,
+      "Gnomevil": 1,
+      "Abyssador": 1
     },
-    "last_detected_services": 2,
+    "last_detected_services": 1,
     "mark": "healthy",
     "has_service_history": true,
     "warzone_executions": [
@@ -12366,14 +12366,14 @@
       "is_ranked": true,
       "insufficient_data": false,
       "insufficient_data_reasons": [],
-      "ranking_position": 2,
+      "ranking_position": 1,
       "economic_score_raw": 8.116099695716093,
       "market_liquidity_score": 0.840956,
       "warzone_health_score": 0.86,
       "final_score": 8.1161,
       "history_health_score": 0.8,
       "current_operational_score": 1.0,
-      "expected_services": 2,
+      "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 85280.64285714286,
       "wz2_expected_value": 82735.35714285714,
@@ -13281,15 +13281,15 @@
     "transfer_type": "regular",
     "battleye_protected": true,
     "battleye_date": "2018-04-19",
-    "tracks_warzone_service": true,
+    "tracks_warzone_service": false,
     "timezone": "America/Sao_Paulo",
     "last_detected_kills": {
       "Deathstrike": 0,
       "Gnomevil": 0,
-      "Abyssador": 1
+      "Abyssador": 0
     },
     "last_detected_services": 0,
-    "mark": "inconclusive",
+    "mark": "na",
     "has_service_history": true,
     "warzone_executions": [
       {
@@ -13304,23 +13304,25 @@
       }
     ],
     "warzone_economic_ranking": {
-      "is_ranked": true,
-      "insufficient_data": false,
-      "insufficient_data_reasons": [],
-      "ranking_position": 6,
+      "is_ranked": false,
+      "insufficient_data": true,
+      "insufficient_data_reasons": [
+        "excluded_na_world"
+      ],
+      "ranking_position": null,
       "economic_score_raw": 7.391917915798818,
       "market_liquidity_score": 0.86514,
-      "warzone_health_score": 0.215,
+      "warzone_health_score": 0.14,
       "final_score": 7.391918,
       "history_health_score": 0.2,
-      "current_operational_score": 0.25,
+      "current_operational_score": 0.0,
       "expected_services": 1,
       "rolling_window_entries_target": 7,
       "wz1_expected_value": 61574.07142857143,
       "wz2_expected_value": 91353.21428571429,
       "wz3_expected_value": 156340.0,
       "service_expected_value": 309267.2857142857,
-      "current_mark_value": 0.5,
+      "current_mark_value": 0.0,
       "market_latest_observation_time": 1789364801.1382413,
       "market_oldest_observation_time": 1789364796.813203,
       "history_last_five_days": [
